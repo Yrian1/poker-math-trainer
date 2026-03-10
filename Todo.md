@@ -1,0 +1,32 @@
+# Poker Math Trainer - TODO
+
+- [x] Initialize React (TypeScript) project with Vite in `app/`
+- [x] Implement Main Screen with "Math Trainer" button
+- [x] Implement Training Selection Screen
+    - [x] Pot Odds button
+    - [x] EV button
+    - [x] SPR button
+- [x] Implement Pot Odds Training Mode
+    - [x] Randomize pot and bet values
+    - [x] Input for pot odds calculation
+    - [x] Feedback logic (accuracy/proximity)
+    - [x] 10-round session logic
+- [x] Implement EV Training Mode
+    - [x] Randomize Probabilities and Win/Loss amounts
+    - [x] Input for EV calculation
+    - [x] Feedback logic
+    - [x] 10-round session logic
+- [x] Implement SPR Training Mode
+    - [x] Randomize Effective Stack and Pot Size
+    - [x] Input for SPR calculation
+    - [x] Feedback logic
+    - [x] 10-round session logic
+- [x] Refactor: Separate trainings into `app/src/trainings/`
+- [x] Visual Enhancement: Integrate Poker Table SVG
+    - [x] Create `poker-table.svg`
+    - [x] Add visual representation to all training modes
+    - [x] Implement 100BB stack context logic
+- [x] Styling and UX Polish (Modern Dark Theme)
+- [ ] Final Validation and Testing
+    - [ ] Run `npx eslint` to debug and clean up
+    - [ ] Verify responsive layout for different screen sizes
